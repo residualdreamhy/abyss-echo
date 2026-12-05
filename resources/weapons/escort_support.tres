@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "工程师支援"
+subtitle = "护送火力"
+damage = 17.0
+rounds_per_second = 1.0
+pellets = 2
+spread_degrees = 5.0
+projectile_speed = 660.0
+projectile_life = 0.63
+tint = Color(0.42, 0.92, 1.0, 1.0)

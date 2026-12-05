@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "净化脉冲"
+detail = "按 H 清除当前异常并补氧，抑制环境 3 秒。冷却 24 秒。"
+emblem = "PURGE"
+stat = 16
+amount = 24.0
+tint = Color(0.42, 0.98, 0.78, 1)

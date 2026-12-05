@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "电弧发射器"
+subtitle = "控场：弹向附近敌人"
+damage = 17.0
+rounds_per_second = 4.8
+projectile_speed = 560.0
+projectile_life = 0.92
+tint = Color(0.58, 0.74, 1, 1)
+hit_mode = 2
+family = 3

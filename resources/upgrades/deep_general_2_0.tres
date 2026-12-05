@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "重力线圈"
+detail = "经验球吸引范围额外增加 64 像素。"
+emblem = "进阶"
+stat = 7
+amount = 64.0
+tint = Color(0.75, 0.7, 1, 1)

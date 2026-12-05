@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "回响拾取线圈"
+detail = "经验球的吸引范围增加 32 像素。"
+emblem = "探索"
+stat = 7
+amount = 32.0
+tint = Color(0.67, 0.88, 0.9, 1)

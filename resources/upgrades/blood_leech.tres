@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "回响汲取"
+detail = "玩家武器按实际伤害的 4% 回血，速率上限为每秒 3% 最大生命。"
+emblem = "生存"
+stat = 18
+amount = 0.04
+tint = Color(0.98, 0.62, 0.77, 1)

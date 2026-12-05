@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "热身补给"
+detail = "进入每场首领战时额外恢复 12 点生命。"
+emblem = "生存"
+stat = 8
+amount = 12.0
+tint = Color(0.67, 0.88, 0.9, 1)

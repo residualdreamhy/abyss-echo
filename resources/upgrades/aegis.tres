@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "折光余裕"
+detail = "延长冲刺后的短暂无敌时间"
+emblem = "I-FR"
+tint = Color(0.51, 0.80, 1, 1)
+stat = 5
+amount = 0.06

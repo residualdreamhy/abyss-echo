@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "冲刺蓄能"
+detail = "冲刺后 1 秒内下一次开火伤害提高 22%。"
+emblem = "反击"
+stat = 13
+amount = 0.22
+tint = Color(0.67, 0.88, 0.9, 1)

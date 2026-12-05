@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Bloom pulse"
+damage = 9.0
+arc_duration = 0.23
+arc_height = 1.0
+impact_radius = 34.0
+tint = Color(0.78, 0.57, 0.95, 1.0)

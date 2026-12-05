@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "震击炮"
+subtitle = "爆发：近距震开盾卫"
+damage = 15.0
+rounds_per_second = 1.26
+pellets = 5
+spread_degrees = 28.0
+projectile_speed = 560.0
+projectile_life = 0.27
+tint = Color(1, 0.64, 0.36, 1)
+hit_mode = 0
+pierces = 1
+slow_seconds = 0.0
+stagger_seconds = 0.7
+family = 6

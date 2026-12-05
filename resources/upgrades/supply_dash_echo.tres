@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "冲刺电容"
+detail = "冲刺后短时间内，下一枪额外造成 25% 伤害。"
+emblem = "电容"
+stat = 13
+amount = 0.25
+tint = Color(0.61, 1.0, 0.84, 1)

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "回响投射器"
+subtitle = "布置：延时震爆并打断"
+damage = 58.0
+rounds_per_second = 1.23
+projectile_speed = 310.0
+projectile_life = 1.02
+tint = Color(0.94, 0.59, 1, 1)
+hit_mode = 3
+family = 4

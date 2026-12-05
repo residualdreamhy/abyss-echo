@@ -1,0 +1,71 @@
+; Abyss Echo — Godot 4.3+ project.
+config_version=5
+
+[application]
+config/name="深渊回响 | Abyss Echo"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://assets/icon.svg"
+
+[autoload]
+EventBus="*res://autoload/event_bus.gd"
+GameManager="*res://autoload/game_manager.gd"
+CampaignRecords="*res://autoload/campaign_records.gd"
+FeedbackAudio="*res://autoload/feedback_audio.gd"
+BattleAudio="*res://autoload/battle_audio.gd"
+VisualFeedback="*res://autoload/visual_feedback.gd"
+
+[display]
+window/size/viewport_width=1152
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[layer_names]
+2d_physics/layer_1="Cave"
+2d_physics/layer_2="Player"
+2d_physics/layer_3="Hostiles"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.033, 0.055, 0.080, 1)
+
+[input]
+move_left={
+"deadzone": 0.2,
+"events":[Object(InputEventKey,"physical_keycode":65)]
+}
+move_right={
+"deadzone": 0.2,
+"events":[Object(InputEventKey,"physical_keycode":68)]
+}
+move_up={
+"deadzone": 0.2,
+"events":[Object(InputEventKey,"physical_keycode":87)]
+}
+move_down={
+"deadzone": 0.2,
+"events":[Object(InputEventKey,"physical_keycode":83)]
+}
+fire={
+"deadzone": 0.2,
+"events":[Object(InputEventMouseButton,"button_index":1)]
+}
+dash={
+"deadzone": 0.2,
+"events":[Object(InputEventKey,"physical_keycode":4194325), Object(InputEventKey,"physical_keycode":32)]
+}
+weapon_one={
+"deadzone": 0.2,
+"events":[Object(InputEventKey,"physical_keycode":49)]
+}
+weapon_two={
+"deadzone": 0.2,
+"events":[Object(InputEventKey,"physical_keycode":50)]
+}
+pause_run={
+"deadzone": 0.2,
+"events":[Object(InputEventKey,"physical_keycode":4194305)]
+}

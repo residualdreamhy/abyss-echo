@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "持久回声"
+detail = "延长诱饵存在时间，让你有更多空间重新站位。"
+emblem = "诱饵"
+tint = Color(0.80, 0.70, 1, 1)
+weapon_mod = 7

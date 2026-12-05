@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "近距破势"
+detail = "霰弹在近距离打断冲锋和盾卫。"
+emblem = "爆发"
+tint = Color(1, 0.75, 0.43, 1)
+weapon_mod = 1

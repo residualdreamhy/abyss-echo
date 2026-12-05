@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "晶束枪"
+subtitle = "精准：低射速高穿透"
+damage = 73.0
+rounds_per_second = 1.0
+pellets = 1
+spread_degrees = 0.0
+projectile_speed = 970.0
+projectile_life = 1.15
+tint = Color(0.61, 1, 0.98, 1)
+hit_mode = 1
+pierces = 2
+slow_seconds = 0.0
+stagger_seconds = 0.0
+family = 5

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "敌方弧线弹"
+subtitle = "落地判定"
+damage = 17.0
+rounds_per_second = 0.61
+pellets = 1
+spread_degrees = 0.0
+projectile_speed = 0.0
+projectile_life = 1.05
+tint = Color(1, 0.42, 0.56, 1)
+arc_duration = 0.84
+arc_height = 67.0
+impact_radius = 28.0

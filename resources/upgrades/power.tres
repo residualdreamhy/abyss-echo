@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "破壳弹芯"
+detail = "基础投射物伤害 +15%"
+emblem = "DMG"
+tint = Color(0.96, 0.63, 0.39, 1)
+stat = 3
+amount = 0.15

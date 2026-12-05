@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "穿晶手枪"
+subtitle = "精准：穿过第一个敌人"
+damage = 28.0
+rounds_per_second = 3.9
+projectile_speed = 800.0
+projectile_life = 1.22
+tint = Color(0.54, 1, 0.87, 1)
+hit_mode = 1
+family = 1

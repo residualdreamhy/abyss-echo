@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "增压喷管"
+detail = "冷凝喷射器弹丸飞行速度增加 26%，飞行时间不变。"
+emblem = "专精"
+stat = 0
+amount = 0.26
+tint = Color(0.62, 0.84, 1, 1)
+weapon_mod = 6
+weapon_stage = 5

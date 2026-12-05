@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "增压震芯"
+detail = "震击炮基础伤害乘以 1.18。"
+emblem = "专精"
+stat = 3
+amount = 0.18
+tint = Color(1, 0.68, 0.37, 1)
+weapon_mod = 5
+weapon_stage = 4

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "定标投掷"
+detail = "回响投射器投射物飞行速度增加 24%，引信不变。"
+emblem = "专精"
+stat = 0
+amount = 0.24
+tint = Color(0.9, 0.64, 1, 1)
+weapon_mod = 3
+weapon_stage = 4

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "共振甲壳"
+detail = "受到的伤害额外减免 8%。"
+emblem = "进阶"
+stat = 15
+amount = 0.08
+tint = Color(0.96, 0.67, 0.73, 1)

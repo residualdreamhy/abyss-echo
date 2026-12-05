@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "间隙穿行"
+detail = "冲刺无敌时长增加 0.08 秒。"
+emblem = "进阶"
+stat = 5
+amount = 0.08
+tint = Color(0.53, 0.8, 1, 1)

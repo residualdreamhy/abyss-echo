@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "诱饵发射器"
+subtitle = "布置：引开近处普通敌人"
+damage = 1.0
+rounds_per_second = 0.7
+pellets = 1
+spread_degrees = 0.0
+projectile_speed = 430.0
+projectile_life = 0.37
+tint = Color(0.84, 0.71, 1, 1)
+hit_mode = 4
+pierces = 1
+slow_seconds = 0.0
+stagger_seconds = 0.0
+family = 8

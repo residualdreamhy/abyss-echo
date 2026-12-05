@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "应急创伤包"
+detail = "立即恢复 25 点生命，不增加上限。"
+emblem = "补给"
+stat = 6
+amount = 25.0
+tint = Color(0.67, 0.88, 0.9, 1)

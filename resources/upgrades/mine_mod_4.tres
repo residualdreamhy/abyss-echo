@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "棱镜校准"
+detail = "晶束枪多穿过一名敌人。"
+emblem = "晶束"
+tint = Color(0.55, 1, 0.91, 1)
+weapon_mod = 4

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "短频脉冲"
+detail = "缩短冲刺冷却时间"
+emblem = "DASH"
+tint = Color(0.62, 0.68, 1, 1)
+stat = 4
+amount = 0.13

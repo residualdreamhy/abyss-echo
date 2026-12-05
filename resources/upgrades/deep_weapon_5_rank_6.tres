@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "裂盾冲击"
+detail = "震击炮在 192 像素内造成硬直，硬直至少 1.75 秒。"
+emblem = "专精"
+stat = 3
+amount = 0.0
+tint = Color(1, 0.68, 0.37, 1)
+weapon_mod = 5
+weapon_stage = 6

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "远投诱饵"
+detail = "诱饵发射器弹体飞行速度增加 35%，引信不变。"
+emblem = "专精"
+stat = 0
+amount = 0.35
+tint = Color(0.86, 0.74, 1, 1)
+weapon_mod = 7
+weapon_stage = 4

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="-32 -32 64 64">
+    <defs><linearGradient id="armor" x1="0%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0" stop-color="#9be6a1"/><stop offset="0.46" stop-color="#9be6a1"/>
+      <stop offset="1" stop-color="#2a7059"/>
+    </linearGradient></defs><path d="M-25 -2 -15 -5Q-9 -10 -2 -9Q8 -10 14 -5Q24 -5 23 0Q24 5 14 5Q8 10 -2 9Q-9 10 -15 5Z" fill="#2a7059" stroke="#111a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-15 0Q-9 -7 0 -7Q8 -7 13 0Q8 7 0 7Q-9 7 -15 0Z" fill="url(#armor)" stroke="#111a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 -6H-1V-2H4V2H-1V6H-5V2H-9V-2H-5Z" fill="#ecffd7" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="0" r="2.6" fill="#ecffd7" stroke="#111a2a" stroke-width="1.3"/></svg>

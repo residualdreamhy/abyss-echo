@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "血能储备"
+detail = "把溢出的吸血存起来。蓄满后，V 抵消下一击，或 B 震伤并打断近敌。两招共用储备和 8 秒冷却。"
+emblem = "生存"
+stat = 19
+amount = 0.09
+tint = Color(0.98, 0.62, 0.77, 1)

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "高压绕组"
+detail = "电弧发射器伤害乘以 1.20，连锁伤害同步增加。"
+emblem = "专精"
+stat = 3
+amount = 0.2
+tint = Color(0.61, 0.79, 1, 1)
+weapon_mod = 2
+weapon_stage = 5

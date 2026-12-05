@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://tests/risk_tactical_world_test.gd" id="1"]
+[node name="RiskTacticalWorldTest" type="Node"]
+script = ExtResource("1")

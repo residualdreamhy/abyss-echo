@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "手枪"
+subtitle = "单发 · 精准"
+damage = 26.0
+rounds_per_second = 4.3
+pellets = 1
+spread_degrees = 2.0
+projectile_speed = 790.0
+projectile_life = 1.0
+tint = Color(0.35, 0.95, 0.87, 1)

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "衍射贯击"
+detail = "晶束枪每次穿过敌人后，这发晶束的伤害提升 12%，最多叠三次。"
+emblem = "专精"
+stat = 3
+amount = 0.0
+tint = Color(0.56, 1, 0.98, 1)
+weapon_mod = 4
+weapon_stage = 6

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "冷凝喷射器"
+subtitle = "控场：减速并配合近打"
+damage = 8.0
+rounds_per_second = 4.9
+pellets = 3
+spread_degrees = 22.0
+projectile_speed = 515.0
+projectile_life = 0.31
+tint = Color(0.59, 0.83, 1, 1)
+hit_mode = 0
+pierces = 1
+slow_seconds = 1.55
+stagger_seconds = 0.0
+family = 7

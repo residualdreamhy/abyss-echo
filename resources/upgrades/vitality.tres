@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "晶核扩容"
+detail = "最大生命 +20，并回复 20"
+emblem = "HP"
+tint = Color(1, 0.43, 0.60, 1)
+stat = 2
+amount = 20.0

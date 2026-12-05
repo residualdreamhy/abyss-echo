@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "回程弹簧"
+detail = "冲刺基础冷却额外缩短 12%，总冷却最多缩短 58%。"
+emblem = "进阶"
+stat = 4
+amount = 0.12
+tint = Color(0.44, 0.91, 0.86, 1)

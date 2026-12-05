@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/core/upgrade_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "晶束蓄容"
+detail = "晶束枪射速提高 15%。"
+emblem = "专精"
+weapon_mod = 4
+weapon_stage = 2
+tint = Color(0.72, 0.88, 1, 1)
